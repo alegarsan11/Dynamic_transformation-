@@ -1,0 +1,4 @@
+/home/alejandro/workspace/FastDDS_dynamic/build/CMakeFiles/publisher_node.dir
+/home/alejandro/workspace/FastDDS_dynamic/build/CMakeFiles/subscriber_node.dir
+/home/alejandro/workspace/FastDDS_dynamic/build/CMakeFiles/edit_cache.dir
+/home/alejandro/workspace/FastDDS_dynamic/build/CMakeFiles/rebuild_cache.dir

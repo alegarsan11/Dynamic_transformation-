@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/alejandro/workspace/FastDDS_dynamic/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
