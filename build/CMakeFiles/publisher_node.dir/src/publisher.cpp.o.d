@@ -410,9 +410,11 @@ CMakeFiles/publisher_node.dir/src/publisher.cpp.o: \
  /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/include/fastdds/dds/core/status/MatchedStatus.hpp \
  /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/include/fastrtps/qos/DeadlineMissedStatus.h \
  /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/include/fastdds/dds/core/status/DeadlineMissedStatus.hpp \
- /home/alejandro/workspace/FastDDS_dynamic/idl/PersonPubSubTypes.hpp \
- /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/include/fastrtps/TopicDataType.h \
- /home/alejandro/workspace/FastDDS_dynamic/idl/Person.hpp \
+ /home/alejandro/workspace/FastDDS_dynamic/idl/GeoFeaturePubSubTypes.h \
+ /home/alejandro/workspace/FastDDS_dynamic/idl/GeoFeature.h \
+ /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/include/fastcdr/cdr/fixed_size_string.hpp \
+ /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/include/fastcdr/xcdr/external.hpp \
+ /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/include/fastcdr/xcdr/optional.hpp \
  /usr/include/nlohmann/json.hpp /usr/include/nlohmann/adl_serializer.hpp \
  /usr/include/nlohmann/detail/abi_macros.hpp \
  /usr/include/nlohmann/detail/conversions/from_json.hpp \

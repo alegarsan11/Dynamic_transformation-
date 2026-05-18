@@ -86,30 +86,46 @@ CMakeFiles/publisher_node.dir/src/publisher.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/publisher_node.dir/src/publisher.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alejandro/workspace/FastDDS_dynamic/src/publisher.cpp -o CMakeFiles/publisher_node.dir/src/publisher.cpp.s
 
-CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.o: CMakeFiles/publisher_node.dir/flags.make
-CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.o: /home/alejandro/workspace/FastDDS_dynamic/idl/PersonPubSubTypes.cpp
-CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.o: CMakeFiles/publisher_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alejandro/workspace/FastDDS_dynamic/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.o -MF CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.o.d -o CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.o -c /home/alejandro/workspace/FastDDS_dynamic/idl/PersonPubSubTypes.cpp
+CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.o: CMakeFiles/publisher_node.dir/flags.make
+CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.o: /home/alejandro/workspace/FastDDS_dynamic/idl/GeoFeature.cxx
+CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.o: CMakeFiles/publisher_node.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alejandro/workspace/FastDDS_dynamic/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.o -MF CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.o.d -o CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.o -c /home/alejandro/workspace/FastDDS_dynamic/idl/GeoFeature.cxx
 
-CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alejandro/workspace/FastDDS_dynamic/idl/PersonPubSubTypes.cpp > CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.i
+CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alejandro/workspace/FastDDS_dynamic/idl/GeoFeature.cxx > CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.i
 
-CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alejandro/workspace/FastDDS_dynamic/idl/PersonPubSubTypes.cpp -o CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.s
+CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alejandro/workspace/FastDDS_dynamic/idl/GeoFeature.cxx -o CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.s
+
+CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.o: CMakeFiles/publisher_node.dir/flags.make
+CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.o: /home/alejandro/workspace/FastDDS_dynamic/idl/GeoFeaturePubSubTypes.cxx
+CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.o: CMakeFiles/publisher_node.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alejandro/workspace/FastDDS_dynamic/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.o -MF CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.o.d -o CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.o -c /home/alejandro/workspace/FastDDS_dynamic/idl/GeoFeaturePubSubTypes.cxx
+
+CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alejandro/workspace/FastDDS_dynamic/idl/GeoFeaturePubSubTypes.cxx > CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.i
+
+CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alejandro/workspace/FastDDS_dynamic/idl/GeoFeaturePubSubTypes.cxx -o CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.s
 
 # Object files for target publisher_node
 publisher_node_OBJECTS = \
 "CMakeFiles/publisher_node.dir/src/publisher.cpp.o" \
-"CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.o"
+"CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.o" \
+"CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.o"
 
 # External object files for target publisher_node
 publisher_node_EXTERNAL_OBJECTS =
 
 publisher_node: CMakeFiles/publisher_node.dir/src/publisher.cpp.o
-publisher_node: CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.o
+publisher_node: CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.o
+publisher_node: CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.o
 publisher_node: CMakeFiles/publisher_node.dir/build.make
 publisher_node: CMakeFiles/publisher_node.dir/compiler_depend.ts
 publisher_node: /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/lib/libfastrtps.so.2.14.3
@@ -119,7 +135,7 @@ publisher_node: /usr/lib/libtinyxml2.so.11.0.0
 publisher_node: /usr/lib/libssl.so
 publisher_node: /usr/lib/libcrypto.so
 publisher_node: CMakeFiles/publisher_node.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/alejandro/workspace/FastDDS_dynamic/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable publisher_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/alejandro/workspace/FastDDS_dynamic/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable publisher_node"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/publisher_node.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

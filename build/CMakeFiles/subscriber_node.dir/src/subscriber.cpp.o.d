@@ -487,6 +487,8 @@ CMakeFiles/subscriber_node.dir/src/subscriber.cpp.o: \
  /usr/include/nlohmann/ordered_map.hpp /usr/include/c++/16.1.1/any \
  /usr/include/nlohmann/detail/macro_unscope.hpp \
  /usr/include/nlohmann/thirdparty/hedley/hedley_undef.hpp \
- /home/alejandro/workspace/FastDDS_dynamic/idl/PersonPubSubTypes.hpp \
- /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/include/fastrtps/TopicDataType.h \
- /home/alejandro/workspace/FastDDS_dynamic/idl/Person.hpp
+ /home/alejandro/workspace/FastDDS_dynamic/idl/GeoFeaturePubSubTypes.h \
+ /home/alejandro/workspace/FastDDS_dynamic/idl/GeoFeature.h \
+ /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/include/fastcdr/cdr/fixed_size_string.hpp \
+ /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/include/fastcdr/xcdr/external.hpp \
+ /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/include/fastcdr/xcdr/optional.hpp

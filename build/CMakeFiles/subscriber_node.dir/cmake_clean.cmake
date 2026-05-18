@@ -1,7 +1,9 @@
 file(REMOVE_RECURSE
   "CMakeFiles/subscriber_node.dir/link.d"
-  "CMakeFiles/subscriber_node.dir/idl/PersonPubSubTypes.cpp.o"
-  "CMakeFiles/subscriber_node.dir/idl/PersonPubSubTypes.cpp.o.d"
+  "CMakeFiles/subscriber_node.dir/idl/GeoFeature.cxx.o"
+  "CMakeFiles/subscriber_node.dir/idl/GeoFeature.cxx.o.d"
+  "CMakeFiles/subscriber_node.dir/idl/GeoFeaturePubSubTypes.cxx.o"
+  "CMakeFiles/subscriber_node.dir/idl/GeoFeaturePubSubTypes.cxx.o.d"
   "CMakeFiles/subscriber_node.dir/src/subscriber.cpp.o"
   "CMakeFiles/subscriber_node.dir/src/subscriber.cpp.o.d"
   "subscriber_node"

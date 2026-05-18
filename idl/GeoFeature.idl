@@ -1,0 +1,15 @@
+struct Position2D {
+    double longitude;
+    double latitude;
+};
+
+struct GeometryData {
+    string type; // "Point", "LineString", o "Polygon"
+    sequence<Position2D> coordinates;
+};
+
+struct GeoFeature {
+    string type; // Siempre "Feature"
+    GeometryData geometry; // Ahora sí: Tipo distinto al nombre de la variable
+    string properties; // Cadena de texto que contendrá un JSON
+};

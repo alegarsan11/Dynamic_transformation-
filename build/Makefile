@@ -142,32 +142,59 @@ subscriber_node/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/subscriber_node.dir/build.make CMakeFiles/subscriber_node.dir/build
 .PHONY : subscriber_node/fast
 
-idl/PersonPubSubTypes.o: idl/PersonPubSubTypes.cpp.o
-.PHONY : idl/PersonPubSubTypes.o
+idl/GeoFeature.o: idl/GeoFeature.cxx.o
+.PHONY : idl/GeoFeature.o
 
 # target to build an object file
-idl/PersonPubSubTypes.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/publisher_node.dir/build.make CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/subscriber_node.dir/build.make CMakeFiles/subscriber_node.dir/idl/PersonPubSubTypes.cpp.o
-.PHONY : idl/PersonPubSubTypes.cpp.o
+idl/GeoFeature.cxx.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/publisher_node.dir/build.make CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/subscriber_node.dir/build.make CMakeFiles/subscriber_node.dir/idl/GeoFeature.cxx.o
+.PHONY : idl/GeoFeature.cxx.o
 
-idl/PersonPubSubTypes.i: idl/PersonPubSubTypes.cpp.i
-.PHONY : idl/PersonPubSubTypes.i
+idl/GeoFeature.i: idl/GeoFeature.cxx.i
+.PHONY : idl/GeoFeature.i
 
 # target to preprocess a source file
-idl/PersonPubSubTypes.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/publisher_node.dir/build.make CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/subscriber_node.dir/build.make CMakeFiles/subscriber_node.dir/idl/PersonPubSubTypes.cpp.i
-.PHONY : idl/PersonPubSubTypes.cpp.i
+idl/GeoFeature.cxx.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/publisher_node.dir/build.make CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/subscriber_node.dir/build.make CMakeFiles/subscriber_node.dir/idl/GeoFeature.cxx.i
+.PHONY : idl/GeoFeature.cxx.i
 
-idl/PersonPubSubTypes.s: idl/PersonPubSubTypes.cpp.s
-.PHONY : idl/PersonPubSubTypes.s
+idl/GeoFeature.s: idl/GeoFeature.cxx.s
+.PHONY : idl/GeoFeature.s
 
 # target to generate assembly for a file
-idl/PersonPubSubTypes.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/publisher_node.dir/build.make CMakeFiles/publisher_node.dir/idl/PersonPubSubTypes.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/subscriber_node.dir/build.make CMakeFiles/subscriber_node.dir/idl/PersonPubSubTypes.cpp.s
-.PHONY : idl/PersonPubSubTypes.cpp.s
+idl/GeoFeature.cxx.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/publisher_node.dir/build.make CMakeFiles/publisher_node.dir/idl/GeoFeature.cxx.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/subscriber_node.dir/build.make CMakeFiles/subscriber_node.dir/idl/GeoFeature.cxx.s
+.PHONY : idl/GeoFeature.cxx.s
+
+idl/GeoFeaturePubSubTypes.o: idl/GeoFeaturePubSubTypes.cxx.o
+.PHONY : idl/GeoFeaturePubSubTypes.o
+
+# target to build an object file
+idl/GeoFeaturePubSubTypes.cxx.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/publisher_node.dir/build.make CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/subscriber_node.dir/build.make CMakeFiles/subscriber_node.dir/idl/GeoFeaturePubSubTypes.cxx.o
+.PHONY : idl/GeoFeaturePubSubTypes.cxx.o
+
+idl/GeoFeaturePubSubTypes.i: idl/GeoFeaturePubSubTypes.cxx.i
+.PHONY : idl/GeoFeaturePubSubTypes.i
+
+# target to preprocess a source file
+idl/GeoFeaturePubSubTypes.cxx.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/publisher_node.dir/build.make CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/subscriber_node.dir/build.make CMakeFiles/subscriber_node.dir/idl/GeoFeaturePubSubTypes.cxx.i
+.PHONY : idl/GeoFeaturePubSubTypes.cxx.i
+
+idl/GeoFeaturePubSubTypes.s: idl/GeoFeaturePubSubTypes.cxx.s
+.PHONY : idl/GeoFeaturePubSubTypes.s
+
+# target to generate assembly for a file
+idl/GeoFeaturePubSubTypes.cxx.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/publisher_node.dir/build.make CMakeFiles/publisher_node.dir/idl/GeoFeaturePubSubTypes.cxx.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/subscriber_node.dir/build.make CMakeFiles/subscriber_node.dir/idl/GeoFeaturePubSubTypes.cxx.s
+.PHONY : idl/GeoFeaturePubSubTypes.cxx.s
 
 src/publisher.o: src/publisher.cpp.o
 .PHONY : src/publisher.o
@@ -227,9 +254,12 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... publisher_node"
 	@echo "... subscriber_node"
-	@echo "... idl/PersonPubSubTypes.o"
-	@echo "... idl/PersonPubSubTypes.i"
-	@echo "... idl/PersonPubSubTypes.s"
+	@echo "... idl/GeoFeature.o"
+	@echo "... idl/GeoFeature.i"
+	@echo "... idl/GeoFeature.s"
+	@echo "... idl/GeoFeaturePubSubTypes.o"
+	@echo "... idl/GeoFeaturePubSubTypes.i"
+	@echo "... idl/GeoFeaturePubSubTypes.s"
 	@echo "... src/publisher.o"
 	@echo "... src/publisher.i"
 	@echo "... src/publisher.s"

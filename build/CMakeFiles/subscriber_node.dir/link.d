@@ -3,7 +3,8 @@ subscriber_node: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/../../../../lib/crti.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16.1.1/crtbeginS.o \
   CMakeFiles/subscriber_node.dir/src/subscriber.cpp.o \
-  CMakeFiles/subscriber_node.dir/idl/PersonPubSubTypes.cpp.o \
+  CMakeFiles/subscriber_node.dir/idl/GeoFeature.cxx.o \
+  CMakeFiles/subscriber_node.dir/idl/GeoFeaturePubSubTypes.cxx.o \
   /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/lib/libfastrtps.so.2.14.3 \
   /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/lib/libfastcdr.so.2.2.1 \
   /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/lib/libfoonathan_memory-0.7.4.a \
@@ -60,7 +61,9 @@ subscriber_node: \
 
 CMakeFiles/subscriber_node.dir/src/subscriber.cpp.o:
 
-CMakeFiles/subscriber_node.dir/idl/PersonPubSubTypes.cpp.o:
+CMakeFiles/subscriber_node.dir/idl/GeoFeature.cxx.o:
+
+CMakeFiles/subscriber_node.dir/idl/GeoFeaturePubSubTypes.cxx.o:
 
 /home/alejandro/workspace/FastDDS_dynamic/fastdds_local/install/lib/libfastrtps.so.2.14.3:
 
